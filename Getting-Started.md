@@ -10,7 +10,7 @@
 ```
 $ sudo add-apt-repository multiverse
 $ sudo apt install virtualbox-guest-dkms virtualbox-guest-x11
+$ restart -r now
 ```
-    iii. reboot 
-`sudo shutdown -r now`
+    
 
