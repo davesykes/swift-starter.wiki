@@ -13,7 +13,7 @@ $ sudo apt install virtualbox-guest-dkms virtualbox-guest-x11
 $ restart -r now
 ```
 
-1. Resize your screen - on virtual box toolbar, click on the screen icon (single monitor one) (virtual screen 1 -> select size)
+5. Resize your screen - on virtual box toolbar, click on the screen icon (single monitor one) (virtual screen 1 -> select size)
 1. Install swift https://www.swift.org/download/
 
 
