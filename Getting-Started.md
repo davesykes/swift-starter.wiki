@@ -26,7 +26,46 @@ $ restart -r now
     1. this should show some bits about your running environment (eg it's on linux), you are now running the swift REPL (Read–eval–print loop) shell
     1. test it: `1+2` should return 3
     1. exit it: `:exit`
-
+1. Install Vapor cli helper
+    1. see https://docs.vapor.codes/4.0/install/linux
+    1. start terminal on ubuntu
+    1. `cd ~/Downloads`
+    1. `git clone https://github.com/vapor/tooolbox.git`
+    1. `cd toolbox`
+    1. `git checkout 13.8.8` Use the latest version number see: https://github.com/vapor/toolbox/tags
+    1. `make install`
+1. Install VSCode
+    1. see https://code.visualstudio.com/docs/setup/linux
+    1. in a browser go to https://code.visualstudio.com/Download and download the .deb file (just save the file, not run it)
+    1. start terminal on ubuntu
+    1. `cd ~/Downloads`
+    1. `sudo apt install ./code<tab>` use the tab autocomplete to fill in the filename
+    1. check it runs OK
+    1. `code .` - starts vs code in the current folder
+    1. when it's running right click on the vs code icon in the favourites bar on the left and add to favourites
+1. Set up git
+    1. start terminal on ubuntu
+    1. `git config --global user.email xyz@abc.com`
+    1. `git config --global user.name xyz`
+1. Create test vapor program
+    1. start terminal on ubuntu
+    1. `cd ~`
+    1. `mkdir projects` or whatever you want to call it
+    1. `cd projects`
+    1. `vapor new hello -n`
+    1. `cd hello`
+    1. `swift run`
+    1. wait for it to say `[ NOTICE ] Server starting on http://127.0.0.1:8080` (might be worth fiddling with VirtualBox settings to allocate more cpus to this box)
+    1. Copy the address, open a browser and paste it in and open the page, it should display `It works!`
+1. Make a change
+    1. CTRL+C to stop the running program
+    1. `code .` to open VS Code in this folder
+    1. Open Sources->App->routes.swift
+    1. Copy the "Hello" block of code, in the new block change Hello to your name, and make the message something interesting
+    1. CTRL+S to save
+    1. go back to the terminal window
+    1. `swift run`
+    1. in the browser go to http://localhost:8080/<yourname> and it should show your interesting message
 
     
 
