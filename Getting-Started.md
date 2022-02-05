@@ -14,7 +14,7 @@ $ restart -r now
 ```
 
 5. Resize your screen - on virtual box toolbar, click on the screen icon (single monitor one) (virtual screen 1 -> select size)
-1. Install swift https://www.swift.org/download/
+1. Install swift https://www.swift.org/download/   https://gist.github.com/Jswizzy/408af5829970f9eb18f9b45f891910bb
     1. Download ubuntu 20.04 version of swift (click on the ubuntu 20.04 name in the first column)
     1. start terminal on ubuntu
     1. go to your downloads folder: `cd ~/Downloads`
